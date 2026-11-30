@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Risfiatul Adawiyah",
+      "email": "risfiatul@example.com",
+      "no_hp": "081234567890",
+      "foto": "profiles/user_1_1234567890.webp",
+      "password": "$2y$12$hasheddummypassword"
+    }
+  ],
+  "tokens": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "token": "1|dummyTokenForTestingPurposeOnly123456789"
+    }
+  ]
+}
